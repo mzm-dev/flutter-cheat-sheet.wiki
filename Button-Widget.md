@@ -43,28 +43,43 @@ You can create a TextButton in Flutter by calling its constructor.
 ```
 
 ## How to style a TextButton
-Using TextButton.styleFrom
+Using Using ButtonStyle
 
 ```dart
-styleFrom({
-  Color? primary, 
-  Color? onSurface, 
-  Color? backgroundColor, 
-  Color? shadowColor, 
-  double? elevation, 
-  TextStyle? textStyle, 
-  EdgeInsetsGeometry? padding, 
-  Size? minimumSize, 
-  Size? fixedSize, 
-  BorderSide? side, 
-  OutlinedBorder? shape, 
-  MouseCursor? enabledMouseCursor, 
-  MouseCursor? disabledMouseCursor, 
+ButtonStyle({
+  MaterialStateProperty<TextStyle?>? textStyle, 
+  MaterialStateProperty<Color?>? backgroundColor, 
+  MaterialStateProperty<Color?>? foregroundColor, 
+  MaterialStateProperty<Color?>? overlayColor, 
+  MaterialStateProperty<Color?>? shadowColor, 
+  MaterialStateProperty<double?>? elevation, 
+  MaterialStateProperty<EdgeInsetsGeometry?>? padding, 
+  MaterialStateProperty<Size?>? minimumSize, 
+  MaterialStateProperty<Size?>? fixedSize, 
+  MaterialStateProperty<BorderSide?>? side, 
+  MaterialStateProperty<OutlinedBorder?>? shape, 
+  MaterialStateProperty<MouseCursor?>? mouseCursor, 
   VisualDensity? visualDensity, 
   MaterialTapTargetSize? tapTargetSize, 
-  Duration? animationDuration, 
-  bool? enableFeedback, 
+  Duration? animationDuration, bool? enableFeedback, 
   AlignmentGeometry? alignment, 
   InteractiveInkFeatureFactory? splashFactory
 })
+```
+
+Example:
+
+```dart
+TextButton(
+              onPressed: () {},
+              child: Text(
+                'Text Button',
+              ),
+              style: ButtonStyle(
+                  side: MaterialStateProperty.all(BorderSide(width: 2, color: Colors.red)),
+                  foregroundColor: MaterialStateProperty.all(Colors.purple),
+                  padding: MaterialStateProperty.all(EdgeInsets.symmetric(vertical: 10, horizontal: 50)),
+                  textStyle: MaterialStateProperty.all(TextStyle(fontSize: 30))
+              )
+),
 ```
