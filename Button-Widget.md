@@ -41,3 +41,30 @@ You can create a TextButton in Flutter by calling its constructor.
     onPressed: null
   )
 ```
+
+## How to style a TextButton
+Using TextButton.styleFrom
+
+```dart
+styleFrom({
+  Color? primary, 
+  Color? onSurface, 
+  Color? backgroundColor, 
+  Color? shadowColor, 
+  double? elevation, 
+  TextStyle? textStyle, 
+  EdgeInsetsGeometry? padding, 
+  Size? minimumSize, 
+  Size? fixedSize, 
+  BorderSide? side, 
+  OutlinedBorder? shape, 
+  MouseCursor? enabledMouseCursor, 
+  MouseCursor? disabledMouseCursor, 
+  VisualDensity? visualDensity, 
+  MaterialTapTargetSize? tapTargetSize, 
+  Duration? animationDuration, 
+  bool? enableFeedback, 
+  AlignmentGeometry? alignment, 
+  InteractiveInkFeatureFactory? splashFactory
+})
+```
