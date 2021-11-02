@@ -18,7 +18,7 @@ You can create a TextButton in Flutter by calling its constructor.
 ## Basic TextButton
 ```dart
   TextButton(
-    child: Text('Woolha.com'),
+    child: Text('Text Button'),
     onPressed: () {
       print('Pressed');
     }
@@ -27,10 +27,17 @@ You can create a TextButton in Flutter by calling its constructor.
 ## TextButton with icon
 ```dart
   TextButton.icon(
-    label: Text('Woolha.com'),
+    label: Text('Text Button Icon'),
     icon: Icon(Icons.web),
     onPressed: () {
       print('Pressed');
     }
+  )
+```
+## How to disable a TextButton
+```dart
+  TextButton(
+    child: Text('Text Button Disable '),
+    onPressed: null
   )
 ```
